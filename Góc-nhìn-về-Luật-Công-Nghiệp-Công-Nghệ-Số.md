@@ -1,1 +1,1 @@
-Chào mọi người, 
+![image](https://github.com/user-attachments/assets/bc07767b-78f7-4120-b284-8cb1a46fcc46)
